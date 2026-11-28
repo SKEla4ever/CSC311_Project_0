@@ -1,0 +1,142 @@
+{
+  "cleaner_version": "V0.1",
+  "source_sha256": "367f5d8c9fcafc6e56c52764163aa4ce90493dc2a4ba1032ada5c9b6126e7646",
+  "original_manifest_sha256": "17cf11915faac9ca2800dbea94463e068505e20aa4d7797f0afc96ed81e07ad1",
+  "classes": [
+    "Baseball",
+    "Basketball",
+    "Soccer"
+  ],
+  "fold_seed": 311,
+  "headers": {
+    "ease": "How easy do you think it would be for someone with no prior experience to start playing this sport recreationally? Rate it on a scale from 0 to 10, where 0 means extremely difficult and 10 means extremely easy.",
+    "strategy": "Success in this sport depends heavily on strategy and planning.",
+    "injury": "Players must be comfortable with a high risk of injury.",
+    "individual": "Individual brilliance can outweigh teamwork in this sport.",
+    "location": "Where might you play this sport?",
+    "season": "During which seasons would you be most likely to play this sport recreationally in Toronto?",
+    "music": "What types of music do you most associate with this sport?",
+    "food": "What foods and drinks do you associate with watching this sport in the place or culture you know best?",
+    "colour": "What colour do you associate with this sport?",
+    "song": "Which song do you associate with this sport?",
+    "feeling": "How do you feel when you watch this sport?",
+    "price": "How much would you be willing to pay for a decent seat at a professional competition of this sport?"
+  },
+  "software": {
+    "python": "3.12.5",
+    "numpy": "2.2.1",
+    "pandas": "2.2.3"
+  },
+  "partitions": {
+    "test": {
+      "rows": 174,
+      "respondents": 58
+    },
+    "train": {
+      "rows": 522,
+      "respondents": 174
+    },
+    "validation": {
+      "rows": 174,
+      "respondents": 58
+    }
+  },
+  "training": {
+    "rows": 522,
+    "respondents": 174,
+    "class_counts": {
+      "Baseball": 174,
+      "Basketball": 174,
+      "Soccer": 174
+    },
+    "fully_missing_rows": 5,
+    "respondents_with_fully_missing_rows": 2,
+    "ease_7_5": 1,
+    "music_conflicts": 11,
+    "price": {
+      "usable": 494,
+      "unavailable": 28,
+      "zero": 54,
+      "median": 100.0,
+      "maximum": 10000.0
+    },
+    "vocabulary_sizes": {
+      "food": 100,
+      "song": 99,
+      "feeling": 100
+    },
+    "feature_dimensions": {
+      "rf": 376,
+      "mlp": 376,
+      "tfidf": 376,
+      "nb": 358
+    },
+    "cv": [
+      {
+        "fold": 0,
+        "fit_rows": 417,
+        "eval_rows": 105,
+        "fit_respondents": 139,
+        "eval_respondents": 35,
+        "columns": {
+          "rf": 335,
+          "mlp": 335,
+          "tfidf": 335,
+          "nb": 317
+        }
+      },
+      {
+        "fold": 1,
+        "fit_rows": 417,
+        "eval_rows": 105,
+        "fit_respondents": 139,
+        "eval_respondents": 35,
+        "columns": {
+          "rf": 346,
+          "mlp": 346,
+          "tfidf": 346,
+          "nb": 328
+        }
+      },
+      {
+        "fold": 2,
+        "fit_rows": 417,
+        "eval_rows": 105,
+        "fit_respondents": 139,
+        "eval_respondents": 35,
+        "columns": {
+          "rf": 338,
+          "mlp": 338,
+          "tfidf": 338,
+          "nb": 320
+        }
+      },
+      {
+        "fold": 3,
+        "fit_rows": 417,
+        "eval_rows": 105,
+        "fit_respondents": 139,
+        "eval_respondents": 35,
+        "columns": {
+          "rf": 346,
+          "mlp": 346,
+          "tfidf": 346,
+          "nb": 328
+        }
+      },
+      {
+        "fold": 4,
+        "fit_rows": 420,
+        "eval_rows": 102,
+        "fit_respondents": 140,
+        "eval_respondents": 34,
+        "columns": {
+          "rf": 337,
+          "mlp": 337,
+          "tfidf": 337,
+          "nb": 319
+        }
+      }
+    ]
+  }
+}
