@@ -1,0 +1,169 @@
+{
+  "accuracy_interval": [
+    0.8946360153256705,
+    0.9425287356321839
+  ],
+  "seed_stability": [
+    {
+      "configuration": [
+        12,
+        1,
+        "sqrt",
+        100,
+        "all",
+        null
+      ],
+      "seed": 42,
+      "accuracy": 0.9195402298850575,
+      "macro_f1": 0.9193789127861782,
+      "nll": 0.40208369027257473,
+      "agreement_with_seed_42": 1.0
+    },
+    {
+      "configuration": [
+        12,
+        1,
+        "sqrt",
+        100,
+        "all",
+        null
+      ],
+      "seed": 7,
+      "accuracy": 0.9099616858237548,
+      "macro_f1": 0.9096304951588238,
+      "nll": 0.39433837615579526,
+      "agreement_with_seed_42": 0.9616858237547893
+    },
+    {
+      "configuration": [
+        12,
+        1,
+        "sqrt",
+        100,
+        "all",
+        null
+      ],
+      "seed": 2026,
+      "accuracy": 0.9157088122605364,
+      "macro_f1": 0.9154191395164325,
+      "nll": 0.39871135132994845,
+      "agreement_with_seed_42": 0.9789272030651341
+    },
+    {
+      "configuration": [
+        12,
+        1,
+        "sqrt",
+        200,
+        "all",
+        null
+      ],
+      "seed": 42,
+      "accuracy": 0.9195402298850575,
+      "macro_f1": 0.9192918756506764,
+      "nll": 0.4050999521595472,
+      "agreement_with_seed_42": 1.0
+    },
+    {
+      "configuration": [
+        12,
+        1,
+        "sqrt",
+        200,
+        "all",
+        null
+      ],
+      "seed": 7,
+      "accuracy": 0.9157088122605364,
+      "macro_f1": 0.9152557391562453,
+      "nll": 0.40287940165283326,
+      "agreement_with_seed_42": 0.9712643678160919
+    },
+    {
+      "configuration": [
+        12,
+        1,
+        "sqrt",
+        200,
+        "all",
+        null
+      ],
+      "seed": 2026,
+      "accuracy": 0.9176245210727969,
+      "macro_f1": 0.9173989419254264,
+      "nll": 0.40670225457043974,
+      "agreement_with_seed_42": 0.9789272030651341
+    }
+  ],
+  "calibration": [
+    {
+      "min_confidence": 0,
+      "count": 138,
+      "confidence": 0.49973285976505055,
+      "accuracy": 0.7608695652173914
+    },
+    {
+      "min_confidence": 0.6,
+      "count": 182,
+      "confidence": 0.7080584179394172,
+      "accuracy": 0.9560439560439561
+    },
+    {
+      "min_confidence": 0.8,
+      "count": 176,
+      "confidence": 0.8738535339464687,
+      "accuracy": 0.9943181818181818
+    },
+    {
+      "min_confidence": 0.95,
+      "count": 26,
+      "confidence": 0.9723628274687051,
+      "accuracy": 1.0
+    }
+  ],
+  "confusion_pairs": [
+    {
+      "actual": "Baseball",
+      "predicted": "Basketball",
+      "count": 3,
+      "mean_top_probability": 0.437118358918144
+    },
+    {
+      "actual": "Baseball",
+      "predicted": "Soccer",
+      "count": 5,
+      "mean_top_probability": 0.5393324800748313
+    },
+    {
+      "actual": "Basketball",
+      "predicted": "Baseball",
+      "count": 8,
+      "mean_top_probability": 0.4860422606473973
+    },
+    {
+      "actual": "Basketball",
+      "predicted": "Soccer",
+      "count": 1,
+      "mean_top_probability": 0.43627134632113324
+    },
+    {
+      "actual": "Soccer",
+      "predicted": "Baseball",
+      "count": 15,
+      "mean_top_probability": 0.509787437231357
+    },
+    {
+      "actual": "Soccer",
+      "predicted": "Basketball",
+      "count": 10,
+      "mean_top_probability": 0.56541485396834
+    }
+  ],
+  "errors_per_respondent": {
+    "0": 137,
+    "1": 32,
+    "2": 5
+  },
+  "confidence_when_correct": 0.7401579899886106,
+  "confidence_when_wrong": 0.5150854049233965
+}
