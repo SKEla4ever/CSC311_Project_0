@@ -35,7 +35,7 @@ That is **36 distinct pipelines**, 12 beyond the grid, which is the proposal's c
 
 **Result.** The locked forest uses **maximum depth 12, minimum leaf size 1, ⌊√D⌋ features per split, and a 200-word cap**. Fitted on all 174 training respondents it has 420 input columns (100 Food, 99 Song and 144 Feeling words), tries 20 features per split, and holds 30,484 nodes. Its fold accuracies with seed 42 were 89.52%, 93.33%, 89.52%, 96.19% and 91.18%.
 
-The 100-word and 200-word versions of this forest are effectively tied. Both scored 91.95% with seed 42. Over three seeds they averaged 91.51% and 91.76%, a paired difference of 0.26 points with interval −0.83 to +0.38. The rule broke the tie on mean macro-F1. The only difference between them is 44 extra Feeling words.
+The 100-word and 200-word versions of this forest are effectively tied. Both scored 91.95% with seed 42. Over three seeds they averaged 91.51% and 91.76%, a paired difference (cap 200 minus cap 100) of +0.26 percentage points with a 95% respondent-bootstrap interval of −0.38 to +0.83 percentage points. The rule broke the tie on mean macro-F1. The only difference between them is 44 extra Feeling words.
 
 ## 3. Depth, leaf size and overfitting
 
