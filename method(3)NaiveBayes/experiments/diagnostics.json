@@ -1,0 +1,181 @@
+{
+  "accuracy_interval": [
+    0.8946360153256705,
+    0.9444444444444444
+  ],
+  "correlations": [
+    {
+      "sport": "Baseball",
+      "first": "location_option_community_recreation_facility",
+      "second": "location_option_private_sports_facility",
+      "correlation": 0.2980894616639844,
+      "eligible_rows": 172
+    },
+    {
+      "sport": "Basketball",
+      "first": "location_option_community_recreation_facility",
+      "second": "location_option_private_sports_facility",
+      "correlation": 0.5148401188723124,
+      "eligible_rows": 172
+    },
+    {
+      "sport": "Soccer",
+      "first": "location_option_community_recreation_facility",
+      "second": "location_option_school_or_university_facility",
+      "correlation": 0.45881790520158977,
+      "eligible_rows": 173
+    },
+    {
+      "sport": "Baseball",
+      "first": "season_option_fall",
+      "second": "season_option_spring",
+      "correlation": 0.35828040309640324,
+      "eligible_rows": 172
+    },
+    {
+      "sport": "Basketball",
+      "first": "season_option_fall",
+      "second": "season_option_spring",
+      "correlation": 0.4745492232379603,
+      "eligible_rows": 172
+    },
+    {
+      "sport": "Soccer",
+      "first": "season_option_fall",
+      "second": "season_option_spring",
+      "correlation": 0.3370919303523861,
+      "eligible_rows": 173
+    },
+    {
+      "sport": "Baseball",
+      "first": "music_option_electronic_or_dance",
+      "second": "music_option_hip_hop_or_rap",
+      "correlation": 0.4340993136577173,
+      "eligible_rows": 172
+    },
+    {
+      "sport": "Basketball",
+      "first": "music_option_pop",
+      "second": "music_option_rock",
+      "correlation": 0.34691862729462947,
+      "eligible_rows": 172
+    },
+    {
+      "sport": "Soccer",
+      "first": "music_option_electronic_or_dance",
+      "second": "music_option_hip_hop_or_rap",
+      "correlation": 0.19108384818936275,
+      "eligible_rows": 173
+    },
+    {
+      "sport": "Baseball",
+      "first": "food__seeds",
+      "second": "food__sunflower",
+      "correlation": 1.0,
+      "eligible_rows": 165
+    },
+    {
+      "sport": "Basketball",
+      "first": "food__i",
+      "second": "food__associate",
+      "correlation": 1.0,
+      "eligible_rows": 163
+    },
+    {
+      "sport": "Soccer",
+      "first": "food__hot",
+      "second": "food__dogs",
+      "correlation": 0.8446157683694663,
+      "eligible_rows": 171
+    },
+    {
+      "sport": "Baseball",
+      "first": "song__to",
+      "second": "song__out",
+      "correlation": 1.0,
+      "eligible_rows": 126
+    },
+    {
+      "sport": "Basketball",
+      "first": "song__jam",
+      "second": "song__space",
+      "correlation": 0.9999999999999999,
+      "eligible_rows": 140
+    },
+    {
+      "sport": "Soccer",
+      "first": "song__for",
+      "second": "song__time",
+      "correlation": 1.0,
+      "eligible_rows": 164
+    },
+    {
+      "sport": "Baseball",
+      "first": "feeling__sport",
+      "second": "feeling__this",
+      "correlation": 0.7623300138489727,
+      "eligible_rows": 166
+    },
+    {
+      "sport": "Basketball",
+      "first": "feeling__fast",
+      "second": "feeling__paced",
+      "correlation": 0.8606959660718004,
+      "eligible_rows": 169
+    },
+    {
+      "sport": "Soccer",
+      "first": "feeling__really",
+      "second": "feeling__for",
+      "correlation": 0.5878787878787884,
+      "eligible_rows": 170
+    },
+    {
+      "sport": "Baseball",
+      "first": "colour_option_white",
+      "second": "colour_option_red",
+      "correlation": 0.041321707694453785,
+      "eligible_rows": 166
+    },
+    {
+      "sport": "Basketball",
+      "first": "colour_option_yellow",
+      "second": "colour_option_brown",
+      "correlation": 0.2119259883319149,
+      "eligible_rows": 170
+    },
+    {
+      "sport": "Soccer",
+      "first": "colour_option_black",
+      "second": "colour_option_white",
+      "correlation": 0.6541137515101639,
+      "eligible_rows": 169
+    }
+  ],
+  "calibration": [
+    {
+      "min_confidence": 0,
+      "count": 13,
+      "confidence": 0.49873342377798163,
+      "accuracy": 0.7692307692307693
+    },
+    {
+      "min_confidence": 0.6,
+      "count": 35,
+      "confidence": 0.717403702635527,
+      "accuracy": 0.4857142857142857
+    },
+    {
+      "min_confidence": 0.8,
+      "count": 51,
+      "confidence": 0.8893153110290027,
+      "accuracy": 0.7843137254901961
+    },
+    {
+      "min_confidence": 0.95,
+      "count": 423,
+      "confidence": 0.9971148371913082,
+      "accuracy": 0.9787234042553191
+    }
+  ]
+}
