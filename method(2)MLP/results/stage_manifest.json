@@ -1,0 +1,466 @@
+[
+  {
+    "stage": "grid",
+    "runs": [
+      {
+        "id": "M01",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M02",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.0001,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M03",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M04",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.001,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M05",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.01,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M06",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.01,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M07",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.1,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M08",
+        "seed": 42,
+        "width": 16,
+        "l2": 0.1,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M09",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M10",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M11",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M12",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M13",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.01,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M14",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.01,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M15",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.1,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M16",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.1,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M17",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M18",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.0001,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M19",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M20",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.001,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M21",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.01,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M22",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.01,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M23",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.1,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M24",
+        "seed": 42,
+        "width": 64,
+        "l2": 0.1,
+        "lr": 0.05,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      }
+    ]
+  },
+  {
+    "stage": "features",
+    "runs": [
+      {
+        "id": "M25",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "structured",
+        "drop_fields": []
+      },
+      {
+        "id": "M26",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": []
+      },
+      {
+        "id": "M27",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 50,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M28",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 200,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M29",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "tfidf",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M30",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "structured",
+        "drop_fields": []
+      },
+      {
+        "id": "M31",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": []
+      },
+      {
+        "id": "M32",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 50,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M33",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 200,
+        "view": "mlp",
+        "representation": "all",
+        "drop_fields": []
+      },
+      {
+        "id": "M34",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "tfidf",
+        "representation": "all",
+        "drop_fields": []
+      }
+    ]
+  },
+  {
+    "stage": "ablation",
+    "runs": [
+      {
+        "id": "M35",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": [
+          "price"
+        ]
+      },
+      {
+        "id": "M36",
+        "seed": 42,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": [
+          "song"
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "seed_stability",
+    "runs": [
+      {
+        "id": "M26",
+        "seed": 7,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": []
+      },
+      {
+        "id": "M26",
+        "seed": 2026,
+        "width": 32,
+        "l2": 0.0001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": []
+      },
+      {
+        "id": "M31",
+        "seed": 7,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": []
+      },
+      {
+        "id": "M31",
+        "seed": 2026,
+        "width": 32,
+        "l2": 0.001,
+        "lr": 0.01,
+        "cap": 100,
+        "view": "mlp",
+        "representation": "song",
+        "drop_fields": []
+      }
+    ]
+  }
+]
