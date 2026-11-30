@@ -64,7 +64,7 @@ These questions are prompts for your model's contribution to the final report. D
 
     Validation is the fairest estimate, because those 58 people played no part in tuning: 89.66%, with a 95% respondent-bootstrap interval of 84.48–94.25%. The OOF score is 91.95% (interval 89.46–94.25%), or 91.76% averaged over three seeds, and the two-point drop to validation is well inside the validation interval. The first row shows that the trees nearly memorise their own data, so it says little about new people.
 
-    Accuracy counts correct sport labels, macro-F1 weights the three sports equally so a weak one cannot hide, and NLL and Brier judge the probabilities (lower is better). [OOF predictions](../method%281%29RF/experiments/oof_predictions.csv) · [Validation metrics](../method%281%29RF/experiments/validation.json) · [Grid figure](../method%281%29RF/figures/grid.png)
+    Accuracy counts correct sport labels, macro-F1 weights the three sports equally so a weak one cannot hide, and NLL and Brier judge the probabilities (lower is better). [Training-row metrics](../method%281%29RF/experiments/training.json) · [OOF predictions](../method%281%29RF/experiments/oof_predictions.csv) · [Validation metrics](../method%281%29RF/experiments/validation.json) · [Grid figure](../method%281%29RF/figures/grid.png)
 
 7. **What were the most informative experimental findings and error patterns?** Which classes or response types were difficult, and what evidence supports your explanation? Discuss any completed ablations, feature analyses, learning curves, or seed comparisons that changed your understanding. When comparing variants, explain what changed and what was kept fixed.
 
