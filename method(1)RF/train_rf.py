@@ -277,6 +277,8 @@ def main(data, out):
     assert np.abs(reloaded - model.predict_proba(x)).max() < 1e-9
     np.testing.assert_array_equal(predict_proba(train_rows[::-1], out)[::-1], reloaded)
     np.testing.assert_array_equal(predict_proba(train_rows[:7], out), reloaded[:7])
+    fit_y = np.array([schema["classes"].index(r["label"]) for r in train_rows])
+    write_json(logs / "training.json", metrics(fit_y, reloaded))  # the export scored on the rows it was fitted on
 
     p = results[winner]["probabilities"]
     save_predictions(logs / "oof_predictions.csv", ordered, p, schema["classes"])
